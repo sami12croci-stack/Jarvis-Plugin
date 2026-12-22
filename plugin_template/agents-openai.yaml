@@ -1,0 +1,6 @@
+interface:
+  display_name: "JARVIS AI"
+  short_description: "Multi-model AI assistant"
+  default_prompt: "Use JARVIS AI for this request. Let it select a suitable configured OpenRouter model automatically."
+policy:
+  allow_implicit_invocation: true

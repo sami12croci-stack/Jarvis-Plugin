@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jarvis-ai",
+  "version": "0.3.0",
+  "description": "JARVIS AI is a multi-model assistant with automatic OpenRouter model routing and user-controlled memory.",
+  "author": {
+    "name": "JARVIS AI"
+  },
+  "keywords": [
+    "assistant",
+    "multi-model",
+    "OpenRouter",
+    "MCP",
+    "memory"
+  ],
+  "logo": "./assets/icon.svg",
+  "composerIcon": "./assets/icon.svg",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "JARVIS AI",
+        "shortDescription": "Multi-model AI assistant",
+        "longDescription": "Ask JARVIS to answer through OpenRouter. It selects a configured model based on the task and can use a small memory store containing only facts you explicitly ask it to remember.",
+        "developerName": "JARVIS AI",
+        "capabilities": [
+          "Conversation",
+          "Model routing",
+          "User-controlled memory"
+        ],
+        "defaultPrompt": "Use JARVIS AI for this request. Let it choose the most suitable configured OpenRouter model automatically. Only save or delete memory when I explicitly ask."
+      }
+    }
+  }
+}
